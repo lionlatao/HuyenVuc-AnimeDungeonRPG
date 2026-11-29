@@ -1,0 +1,54 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Visual Studio / Rider / IDE cache
+.vs/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+sysinfo.txt
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt.meta
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Legacy backups and generated captures
+Documentation/Backups/
+Documentation/Screenshots/
+Documentation/Presentation044/
+Documentation/CombatPresentation/
+Documentation/StandaloneSmoke/
+Documentation/Quota01/
+Documentation/Quota02/
+Documentation/Quota03/
+BaoCaoDoAn_NguyenTrongQuynh/
+
+# Oversized raw asset-store archives (>100MB GitHub limit; extracted assets are in Assets/)
+*.unitypackage
