@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 058c77afc71ecfa4a8307c930f63161e, type: 3}
+  m_Name: Typography
+  m_EditorClassIdentifier: Assembly-CSharp::AnimeDungeon.GameTypography
+  body: {fileID: 12800000, guid: 5966ca6ea9e11a94cae975cd9d625205, type: 3}
+  emphasis: {fileID: 12800000, guid: f4986c60df7cc4b41b7a16c1c850efbf, type: 3}
+  heading: {fileID: 12800000, guid: e2065950796e2cf429e26e7c91ec9c9b, type: 3}

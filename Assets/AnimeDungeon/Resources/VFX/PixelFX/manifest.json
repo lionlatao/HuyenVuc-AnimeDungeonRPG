@@ -1,0 +1,163 @@
+{
+  "portal": {
+    "cols": 8,
+    "frames": 72,
+    "rows": 9,
+    "loop": false,
+    "fps": 30
+  },
+  "spell-charge": {
+    "cols": 8,
+    "frames": 48,
+    "rows": 6,
+    "loop": false,
+    "fps": 30
+  },
+  "big-explosion": {
+    "cols": 8,
+    "frames": 217,
+    "rows": 28,
+    "loop": false,
+    "fps": 30
+  },
+  "grenade": {
+    "cols": 8,
+    "frames": 127,
+    "rows": 16,
+    "loop": false,
+    "fps": 30
+  },
+  "plasma-explosion": {
+    "cols": 8,
+    "frames": 52,
+    "rows": 7,
+    "loop": false,
+    "fps": 30
+  },
+  "smoke-bomb": {
+    "cols": 8,
+    "frames": 151,
+    "rows": 19,
+    "loop": false,
+    "fps": 30
+  },
+  "fire-ring": {
+    "cols": 8,
+    "frames": 118,
+    "rows": 15,
+    "loop": false,
+    "fps": 30
+  },
+  "fireball": {
+    "cols": 8,
+    "frames": 36,
+    "rows": 5,
+    "loop": false,
+    "fps": 30
+  },
+  "chain-lightning": {
+    "cols": 8,
+    "frames": 55,
+    "rows": 7,
+    "loop": false,
+    "fps": 30
+  },
+  "charge-up": {
+    "cols": 8,
+    "frames": 82,
+    "rows": 11,
+    "loop": false,
+    "fps": 30
+  },
+  "lightning-strike": {
+    "cols": 8,
+    "frames": 91,
+    "rows": 12,
+    "loop": false,
+    "fps": 30
+  },
+  "thunderclap": {
+    "cols": 8,
+    "frames": 58,
+    "rows": 8,
+    "loop": false,
+    "fps": 30
+  },
+  "double-slash": {
+    "cols": 8,
+    "frames": 25,
+    "rows": 4,
+    "loop": false,
+    "fps": 30
+  },
+  "sword-slash": {
+    "cols": 8,
+    "frames": 24,
+    "rows": 3,
+    "loop": false,
+    "fps": 30
+  },
+  "tornado": {
+    "cols": 8,
+    "frames": 60,
+    "rows": 8,
+    "loop": false,
+    "fps": 30
+  },
+  "energy-disc": {
+    "cols": 8,
+    "frames": 15,
+    "rows": 2,
+    "loop": false,
+    "fps": 30
+  },
+  "rocket": {
+    "cols": 8,
+    "frames": 36,
+    "rows": 5,
+    "loop": false,
+    "fps": 30
+  },
+  "jetpack": {
+    "cols": 8,
+    "frames": 60,
+    "rows": 8,
+    "loop": false,
+    "fps": 30
+  },
+  "dark-explosion": {
+    "cols": 8,
+    "frames": 115,
+    "rows": 15,
+    "loop": false,
+    "fps": 30
+  },
+  "shadow-flames": {
+    "cols": 8,
+    "frames": 72,
+    "rows": 9,
+    "loop": false,
+    "fps": 30
+  },
+  "burning": {
+    "cols": 8,
+    "frames": 36,
+    "rows": 5,
+    "loop": false,
+    "fps": 30
+  },
+  "combo-counter": {
+    "cols": 8,
+    "frames": 45,
+    "rows": 6,
+    "loop": false,
+    "fps": 30
+  },
+  "crit-number": {
+    "cols": 8,
+    "frames": 46,
+    "rows": 6,
+    "loop": false,
+    "fps": 30
+  }
+}

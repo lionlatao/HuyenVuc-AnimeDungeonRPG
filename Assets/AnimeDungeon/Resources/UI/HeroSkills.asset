@@ -1,0 +1,676 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2776c29fc5b75fd46bfbfda503b1be45, type: 3}
+  m_Name: HeroSkills
+  m_EditorClassIdentifier: Assembly-CSharp::AnimeDungeon.HeroSkillCatalog
+  heroes:
+  - hero: Naruto
+    accent: {r: 1, g: 0.64, b: 0.16, a: 1}
+    skills:
+    - id: 0
+      key: Q
+      title: Rasengan
+      description: "T\u1EE5 chakra t\u1EA1i b\xE0n tay, lao t\u1EDBi v\xE0 g\xE2y
+        s\xE1t th\u01B0\u01A1ng khi qu\u1EA3 c\u1EA7u ch\u1EA1m m\u1EE5c ti\xEAu.
+        \u0110\u1EA9y l\xF9i qu\xE1i."
+      animation: Punch_Cross
+      icon: {fileID: 21300000, guid: 9573185a313ad8441be74cf5448266f2, type: 3}
+      mp: 20
+      cooldown: 4
+      damage: 76
+      range: 5
+      heal: 0
+      color: {r: 0.1, g: 0.65, b: 1, a: 1}
+      mechanic: 0
+      windup: 0.24
+      active: 0.36
+      recovery: 0.16
+      interruptUntil: 0.17999999
+      cancelAfter: 0.528
+      knockback: 5
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 1
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Naruto_Rasengan_Charge
+      castSfx: Naruto_Rasengan_Rush
+      impactSfx: Naruto_Rasengan_Impact
+    - id: 1
+      key: E
+      title: Kage Bunshin no Jutsu
+      description: "K\u1EBFt \u1EA5n v\xE0 tri\u1EC7u h\u1ED3i hai ph\xE2n th\xE2n
+        c\xF3 HP, t\u1EF1 truy \u0111u\u1ED5i v\xE0 \u0111\u1EA5m trong 8 gi\xE2y.
+        S\xE1t th\u01B0\u01A1ng ghi theo s\xE1u c\xFA \u0111\u1EA5m."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: ee7211230761275478f013455ba96566, type: 3}
+      mp: 30
+      cooldown: 7
+      damage: 108
+      range: 16
+      heal: 0
+      color: {r: 1, g: 0.64, b: 0.16, a: 1}
+      mechanic: 1
+      windup: 0.28
+      active: 0.12
+      recovery: 0.16
+      interruptUntil: 0.21000001
+      cancelAfter: 0.376
+      knockback: 2
+      stun: 0.2
+      duration: 8
+      projectileSpeed: 28
+      radius: 1
+      hits: 6
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Ninja_HandSeal
+      castSfx: Naruto_Clone_Poof
+      impactSfx: Impact
+    - id: 2
+      key: R
+      title: Rasenshuriken
+      description: "T\u1EA1o phong chakra t\u1EA1i tay, th\u1EF1c hi\u1EC7n \u0111\u1ED9ng
+        t\xE1c n\xE9m. Shuriken bay v\xE0 ph\xE1t n\u1ED5 t\u1EA1i \u0111i\u1EC3m
+        va ch\u1EA1m."
+      animation: OverhandThrow
+      icon: {fileID: 21300000, guid: 0326d7ae7d5e66c49835467d182004bd, type: 3}
+      mp: 65
+      cooldown: 20
+      damage: 235
+      range: 22
+      heal: 0
+      color: {r: 0.1, g: 0.65, b: 1, a: 1}
+      mechanic: 2
+      windup: 0.4
+      active: 0.16
+      recovery: 0.22
+      interruptUntil: 0.3
+      cancelAfter: 0.528
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 33
+      radius: 4
+      hits: 1
+      unlockChapter: 0
+      ultimate: 1
+      windupSfx: Naruto_Rasenshuriken_Spin
+      castSfx: Naruto_Rasenshuriken_Throw
+      impactSfx: Naruto_Rasenshuriken_Detonate
+    - id: 3
+      key: F
+      title: Kurama Chakra Mode
+      description: "K\u1EBFt \u1EA5n, h\u1ED3i 45 HP. Chakra v\xE0ng t\u0103ng s\xE1t
+        th\u01B0\u01A1ng 40%, t\u1ED1c \u0111\u1ED9 25% v\xE0 t\u1ED1c \u0111\xE1nh
+        25% trong 10 gi\xE2y."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: ec1c4e781f00ee24b87a6d177646106c, type: 3}
+      mp: 35
+      cooldown: 16
+      damage: 0
+      range: 0
+      heal: 45
+      color: {r: 1, g: 0.64, b: 0.16, a: 1}
+      mechanic: 3
+      windup: 0.25
+      active: 0.1
+      recovery: 0.16
+      interruptUntil: 0.1875
+      cancelAfter: 0.33
+      knockback: 2
+      stun: 0.2
+      duration: 10
+      projectileSpeed: 28
+      radius: 0
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Ninja_HandSeal
+      castSfx: Naruto_Kurama_Roar
+      impactSfx: Chakra_Heal
+    - id: 4
+      key: EX
+      title: Sage Mode
+      description: "K\xEDch ho\u1EA1t Hi\u1EC1n Nh\xE2n: h\u1ED3i 35 HP, t\u0103ng
+        30% s\xE1t th\u01B0\u01A1ng, 25% t\u1ED1c \u0111\xE1nh, h\u1ED3i 6 MP/s v\xE0
+        gi\u1EA3m 28% s\xE1t th\u01B0\u01A1ng nh\u1EADn trong 12 gi\xE2y."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: 953699dd045d4218a393b0065387fc03, type: 3}
+      mp: 30
+      cooldown: 20
+      damage: 0
+      range: 0
+      heal: 35
+      color: {r: 1, g: 0.64, b: 0.16, a: 1}
+      mechanic: 4
+      windup: 0.3
+      active: 0.1
+      recovery: 0.18
+      interruptUntil: 0.22500001
+      cancelAfter: 0.38000003
+      knockback: 2
+      stun: 0.2
+      duration: 12
+      projectileSpeed: 28
+      radius: 0
+      hits: 1
+      unlockChapter: 1
+      ultimate: 0
+      windupSfx: Naruto_Sage_Gather
+      castSfx: Naruto_Sage_Awaken
+      impactSfx: Chakra_Heal
+    - id: 5
+      key: EX
+      title: "\u0110\u1EA1i Ng\u1ECDc Rasengan"
+      description: "T\u1EE5 chakra r\u1ED3i gi\u1EA3i ph\xF3ng m\u1ED9t \u0111\u1EA1i
+        ng\u1ECDc xo\xE1y, \u0111\xE1nh b\u1EADt v\xE0 g\xE2y cho\xE1ng c\xE1c m\u1EE5c
+        ti\xEAu xung quanh."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: c36a928f8ed74a5890d9c1d6077ca6c5, type: 3}
+      mp: 80
+      cooldown: 30
+      damage: 300
+      range: 9
+      heal: 0
+      color: {r: 1, g: 0.64, b: 0.16, a: 1}
+      mechanic: 5
+      windup: 0.52
+      active: 0.22
+      recovery: 0.24
+      interruptUntil: 0.39
+      cancelAfter: 0.696
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 8
+      hits: 1
+      unlockChapter: 2
+      ultimate: 1
+      windupSfx: Naruto_Oodama_Charge
+      castSfx: Naruto_Oodama_Release
+      impactSfx: Naruto_Oodama_Impact
+  - hero: Sasuke
+    accent: {r: 0.55, g: 0.3, b: 1, a: 1}
+    skills:
+    - id: 0
+      key: Q
+      title: Chidori
+      description: "H\u1EA1 tr\u1ECDng t\xE2m, t\u1EE5 s\xE9t \u1EDF tay v\xE0 lao
+        th\u1EB3ng t\u1EDBi. S\xE1t th\u01B0\u01A1ng ch\u1EC9 xu\u1EA5t hi\u1EC7n
+        khi b\xE0n tay \u0111\xE2m tr\xFAng."
+      animation: Punch_Cross
+      icon: {fileID: 21300000, guid: a2fa2c3436805a548a87bd711d0a59ea, type: 3}
+      mp: 22
+      cooldown: 4.5
+      damage: 78
+      range: 6
+      heal: 0
+      color: {r: 0.1, g: 0.65, b: 1, a: 1}
+      mechanic: 6
+      windup: 0.25
+      active: 0.34
+      recovery: 0.16
+      interruptUntil: 0.1875
+      cancelAfter: 0.522
+      knockback: 5
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 1
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Sasuke_Chidori_Chirp
+      castSfx: Sasuke_Chidori_Dash
+      impactSfx: Sasuke_Chidori_Pierce
+    - id: 1
+      key: E
+      title: Chidori Nagashi
+      description: "K\u1EBFt \u1EA5n r\u1ED3i ph\xF3ng \u0111i\u1EC7n t\u1EEB c\u01A1
+        th\u1EC3 v\xE0o c\xE1c m\u1EE5c ti\xEAu g\u1EA7n, g\xE2y cho\xE1ng trong
+        0,8 gi\xE2y."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: e52ca9b580188cf4a8054bd6a1583191, type: 3}
+      mp: 32
+      cooldown: 8
+      damage: 92
+      range: 6
+      heal: 0
+      color: {r: 0.55, g: 0.3, b: 1, a: 1}
+      mechanic: 7
+      windup: 0.24
+      active: 0.16
+      recovery: 0.16
+      interruptUntil: 0.17999999
+      cancelAfter: 0.368
+      knockback: 2
+      stun: 0.8
+      duration: 0
+      projectileSpeed: 28
+      radius: 6
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Ninja_HandSeal
+      castSfx: Sasuke_Nagashi_Burst
+      impactSfx: Lightning_Impact
+    - id: 2
+      key: R
+      title: Kirin
+      description: "T\u1EADp trung chakra, g\u1ECDi s\xE9t \u0111\xE1nh t\u1EA1i
+        m\u1EE5c ti\xEAu \u0111ang ng\u1EAFm; g\xE2y s\xE1t th\u01B0\u01A1ng trong
+        v\xF9ng va ch\u1EA1m."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: 7a2e059bb425ca94cb010bbfb08476bf, type: 3}
+      mp: 70
+      cooldown: 23
+      damage: 240
+      range: 20
+      heal: 0
+      color: {r: 0.1, g: 0.65, b: 1, a: 1}
+      mechanic: 8
+      windup: 0.42
+      active: 0.16
+      recovery: 0.22
+      interruptUntil: 0.315
+      cancelAfter: 0.548
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 5
+      hits: 1
+      unlockChapter: 0
+      ultimate: 1
+      windupSfx: Sasuke_Kirin_Rumble
+      castSfx: Sasuke_Kirin_Call
+      impactSfx: Sasuke_Kirin_Strike
+    - id: 3
+      key: F
+      title: "\u1EA2nh B\u1ED9"
+      description: "Thu\u1EA5n th\xE2n h\xF3a ch\u1EDBp l\u01B0\u1EDBt xuy\xEAn m\u1EE5c
+        ti\xEAu, g\xE2y 52 ST l\xF4i \u0111i\u1EC7n, h\u1ED3i 25 HP + 15 MP v\xE0
+        mi\u1EC5n nhi\u1EC5m s\xE1t th\u01B0\u01A1ng 1,2 gi\xE2y."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: 5eb4c2cef91a6524c81bb2a0893bbc25, type: 3}
+      mp: 25
+      cooldown: 12
+      damage: 52
+      range: 5
+      heal: 25
+      color: {r: 0.55, g: 0.3, b: 1, a: 1}
+      mechanic: 9
+      windup: 0.08
+      active: 0.12
+      recovery: 0.14
+      interruptUntil: 0.06
+      cancelAfter: 0.176
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 0
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: 
+      castSfx: Sasuke_ShadowStep
+      impactSfx: Lightning_Impact
+    - id: 4
+      key: EX
+      title: "Katon: G\u014Dkaky\u016B no Jutsu"
+      description: "K\u1EBFt \u1EA5n, \u0111\u01B0a tay g\u1EA7n mi\u1EC7ng r\u1ED3i
+        ph\xF3ng m\u1ED9t c\u1EA7u l\u1EEDa. V\u1EE5 n\u1ED5 g\xE2y s\xE1t th\u01B0\u01A1ng
+        t\u1EA1i \u0111i\u1EC3m ch\u1EA1m."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: b2e9192feb1446269fa180aaac8ef03a, type: 3}
+      mp: 28
+      cooldown: 7
+      damage: 100
+      range: 22
+      heal: 0
+      color: {r: 0.55, g: 0.3, b: 1, a: 1}
+      mechanic: 10
+      windup: 0.32
+      active: 0.16
+      recovery: 0.18
+      interruptUntil: 0.24
+      cancelAfter: 0.44799998
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 31
+      radius: 2.6
+      hits: 1
+      unlockChapter: 1
+      ultimate: 0
+      windupSfx: Sasuke_Katon_Inhale
+      castSfx: Katon_Fireball
+      impactSfx: Sasuke_Katon_Impact
+    - id: 5
+      key: EX
+      title: Amaterasu
+      description: "T\u1EADp trung \xE1nh nh\xECn l\xEAn m\u1EE5c ti\xEAu, t\u1EA1o
+        l\u1EEDa \u0111en g\xE2y n\u0103m l\u1EA7n s\xE1t th\u01B0\u01A1ng trong
+        3,75 gi\xE2y."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: 96e75cefa59a41ffa9c3be0bf54e1bcb, type: 3}
+      mp: 38
+      cooldown: 14
+      damage: 185
+      range: 20
+      heal: 0
+      color: {r: 0.55, g: 0.3, b: 1, a: 1}
+      mechanic: 11
+      windup: 0.3
+      active: 0.12
+      recovery: 0.16
+      interruptUntil: 0.22500001
+      cancelAfter: 0.396
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 1
+      hits: 5
+      unlockChapter: 1
+      ultimate: 0
+      windupSfx: Sasuke_Sharingan_Eye
+      castSfx: Sasuke_Amaterasu_Ignite
+      impactSfx: Sasuke_Amaterasu_Burn
+    - id: 6
+      key: EX
+      title: "Susanoo \xB7 H\u1ED9 Th\u1EC3"
+      description: "Kho\xE1c chi\u1EBFn gi\xE1p Mangeky\u014D Sharingan: h\u1ED3i
+        30 HP, t\u0103ng 20% uy l\u1EF1c, gi\u1EA3m 45% s\xE1t th\u01B0\u01A1ng nh\u1EADn
+        v\xE0 t\u1EF1 \u0111\u1ED9ng ch\xE9m ki\u1EBFm kh\xED 36 ST."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: db064ed6ec1e4a9fb2bbb6f162d7d550, type: 3}
+      mp: 50
+      cooldown: 26
+      damage: 36
+      range: 4
+      heal: 30
+      color: {r: 0.55, g: 0.3, b: 1, a: 1}
+      mechanic: 12
+      windup: 0.32
+      active: 0.14
+      recovery: 0.2
+      interruptUntil: 0.24
+      cancelAfter: 0.43199998
+      knockback: 2
+      stun: 0.2
+      duration: 10
+      projectileSpeed: 28
+      radius: 2
+      hits: 1
+      unlockChapter: 2
+      ultimate: 0
+      windupSfx: Sasuke_Sharingan_Eye
+      castSfx: Sasuke_Susanoo_Manifest
+      impactSfx: Sasuke_Susanoo_Slash
+    - id: 7
+      key: EX
+      title: Indra's Arrow
+      description: "T\u1EA1o cung n\u0103ng l\u01B0\u1EE3ng, k\xE9o d\xE2y, ng\u1EAFm
+        v\xE0 b\u1EAFn m\u0169i t\xEAn s\xE9t l\u1EDBn. S\xE1t th\u01B0\u01A1ng n\u1ED5
+        theo \u0111i\u1EC3m va ch\u1EA1m."
+      animation: OverhandThrow
+      icon: {fileID: 21300000, guid: 6b87e98104bc4f4485b8cb85526cac87, type: 3}
+      mp: 85
+      cooldown: 32
+      damage: 320
+      range: 28
+      heal: 0
+      color: {r: 0.1, g: 0.65, b: 1, a: 1}
+      mechanic: 13
+      windup: 0.54
+      active: 0.16
+      recovery: 0.24
+      interruptUntil: 0.40500003
+      cancelAfter: 0.66800004
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 36
+      radius: 6
+      hits: 1
+      unlockChapter: 2
+      ultimate: 1
+      windupSfx: Sasuke_Indra_BowDraw
+      castSfx: Sasuke_Indra_Release
+      impactSfx: Sasuke_Indra_Impact
+  - hero: Reze
+    accent: {r: 1, g: 0.2, b: 0.06, a: 1}
+    skills:
+    - id: 0
+      key: Q
+      title: "Bom K\xEDch"
+      description: "\u0110\u01B0a tay l\u1EA5y \u0111\xE0 r\u1ED3i n\xE9m bom theo
+        \u0111\u01B0\u1EDDng v\xF2ng cung. Bom n\u1ED5 khi ch\u1EA1m qu\xE1i ho\u1EB7c
+        h\u1EBFt qu\u1EF9 \u0111\u1EA1o."
+      animation: OverhandThrow
+      icon: {fileID: 21300000, guid: 66658409a9e2501419e050eba8aebf19, type: 3}
+      mp: 20
+      cooldown: 5
+      damage: 70
+      range: 20
+      heal: 0
+      color: {r: 1, g: 0.2, b: 0.06, a: 1}
+      mechanic: 14
+      windup: 0.24
+      active: 0.14
+      recovery: 0.16
+      interruptUntil: 0.17999999
+      cancelAfter: 0.352
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 2.4
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Reze_PinFlick
+      castSfx: Reze_Bomb_Throw
+      impactSfx: Reze_Bomb_Explode
+    - id: 1
+      key: E
+      title: "H\u1ECFa Ti\u1EC5n B\u1ED9c Ph\xE1"
+      description: "K\xEDch n\u1ED5 ph\u1EA3n l\u1EF1c d\u01B0\u1EDBi ch\xE2n, lao
+        v\xFAt t\u1EDBi tr\u01B0\u1EDBc nh\u01B0 \u0111\u1EA7u \u0111\u1EA1n s\u1ED1ng
+        v\xE0 nghi\u1EC1n n\xE1t m\u1ECDi k\u1EBB \u0111\u1ECBch tr\xEAn \u0111\u01B0\u1EDDng
+        bay."
+      animation: Punch_Cross
+      icon: {fileID: 21300000, guid: 39c90400034dea448acbdd503d6d1328, type: 3}
+      mp: 30
+      cooldown: 8
+      damage: 96
+      range: 5
+      heal: 0
+      color: {r: 1, g: 0.2, b: 0.06, a: 1}
+      mechanic: 15
+      windup: 0.18
+      active: 0.36
+      recovery: 0.16
+      interruptUntil: 0.135
+      cancelAfter: 0.46800002
+      knockback: 5
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 2
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Reze_PinFlick
+      castSfx: Reze_Rocket_Boost
+      impactSfx: Reze_Rocket_Impact
+    - id: 2
+      key: R
+      title: "\u0110\u1EA1i B\u1ED9c Ph\xE1"
+      description: "T\u1EE5 n\u0103ng l\u01B0\u1EE3ng t\u1EA1i tay v\xE0 k\xEDch
+        n\u1ED5 to\xE0n b\u1ED9 v\xF9ng quanh Reze. H\u1EA5t v\u0103ng qu\xE1i, k\xE8m
+        s\xF3ng xung k\xEDch."
+      animation: OverhandThrow
+      icon: {fileID: 21300000, guid: 12441e0ed0786f841ac801d5ba8dc65c, type: 3}
+      mp: 70
+      cooldown: 24
+      damage: 240
+      range: 10
+      heal: 0
+      color: {r: 1, g: 0.2, b: 0.06, a: 1}
+      mechanic: 20
+      windup: 0.5
+      active: 0.22
+      recovery: 0.24
+      interruptUntil: 0.375
+      cancelAfter: 0.676
+      knockback: 5
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 9
+      hits: 1
+      unlockChapter: 0
+      ultimate: 1
+      windupSfx: Reze_Nuclear_Charge
+      castSfx: Reze_GrandExplosion
+      impactSfx: Reze_GrandExplosion
+    - id: 3
+      key: F
+      title: "Huy\u1EBFt H\u1ED3i"
+      description: "K\xEDch ho\u1EA1t huy\u1EBFt thu\u1EADt h\u1ED3i ngay 45 HP,
+        ph\xE1t n\u1ED5 s\xF3ng xung k\xEDch \u0111\u1EA9y l\xF9i k\u1EBB \u0111\u1ECBch
+        g\u1EA7n v\xE0 b\u1EA5t t\u1EED 1,0 gi\xE2y."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: 3ae6395c93a67bd4aab9633ec975c5bc, type: 3}
+      mp: 28
+      cooldown: 15
+      damage: 55
+      range: 0
+      heal: 45
+      color: {r: 1, g: 0.2, b: 0.06, a: 1}
+      mechanic: 17
+      windup: 0.2
+      active: 0.12
+      recovery: 0.16
+      interruptUntil: 0.15
+      cancelAfter: 0.296
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 0
+      hits: 1
+      unlockChapter: 0
+      ultimate: 0
+      windupSfx: Reze_Blood_Focus
+      castSfx: Reze_Blood_Burst
+      impactSfx: Crimson_Heal
+    - id: 4
+      key: EX
+      title: "M\u01B0a Bom"
+      description: "Vung tay g\u1ECDi s\xE1u qu\u1EA3 bom r\u01A1i xu\u1ED1ng v\xF9ng
+        m\u1EE5c ti\xEAu. M\u1ED7i qu\u1EA3 c\xF3 qu\u1EF9 \u0111\u1EA1o v\xE0 v\xF9ng
+        n\u1ED5 ri\xEAng."
+      animation: OverhandThrow
+      icon: {fileID: 21300000, guid: 3a4126d500564665a6de6efa589430df, type: 3}
+      mp: 55
+      cooldown: 18
+      damage: 62
+      range: 20
+      heal: 0
+      color: {r: 1, g: 0.2, b: 0.06, a: 1}
+      mechanic: 18
+      windup: 0.28
+      active: 0.72
+      recovery: 0.18
+      interruptUntil: 0.21000001
+      cancelAfter: 0.856
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 30
+      radius: 2.3
+      hits: 6
+      unlockChapter: 1
+      ultimate: 0
+      windupSfx: Reze_PinFlick
+      castSfx: Reze_Mortar_Volley
+      impactSfx: Reze_Bomb_Explode
+    - id: 5
+      key: EX
+      title: "H\xF3a Th\xE2n Qu\u1EF7 Bom"
+      description: "R\xFAt ch\u1ED1t tr\xEAn c\u1ED5, n\u1ED5 tung v\xF9ng xung quanh
+        v\xE0 h\u1ED3i 35 HP; t\u0103ng 45% s\xE1t th\u01B0\u01A1ng, 25% t\u1ED1c
+        ch\u1EA1y, 20% t\u1ED1c \u0111\xE1nh v\xE0 20% ch\u1ED1ng ch\u1ECBu."
+      animation: Spell_Simple_Shoot
+      icon: {fileID: 21300000, guid: a7c5e649c2e0453aa1e8128536c6070f, type: 3}
+      mp: 45
+      cooldown: 24
+      damage: 65
+      range: 0
+      heal: 35
+      color: {r: 1, g: 0.2, b: 0.06, a: 1}
+      mechanic: 19
+      windup: 0.36
+      active: 0.14
+      recovery: 0.18
+      interruptUntil: 0.27
+      cancelAfter: 0.472
+      knockback: 2
+      stun: 0.2
+      duration: 10
+      projectileSpeed: 28
+      radius: 0
+      hits: 1
+      unlockChapter: 2
+      ultimate: 0
+      windupSfx: Reze_NeckPin_Pull
+      castSfx: Reze_BombDevil_Transform
+      impactSfx: Reze_Bomb_Explode
+    - id: 6
+      key: EX
+      title: "B\u1ED9c Ph\xE1 Li\xEAn Ho\xE0n"
+      description: "K\xEDch ho\u1EA1t b\u1ED1n v\u1EE5 n\u1ED5 n\u1ED1i ti\u1EBFp
+        tr\xEAn \u0111\u01B0\u1EDDng ph\xEDa tr\u01B0\u1EDBc. M\u1ED7i v\u1EE5 n\u1ED5
+        c\xF3 v\xF9ng s\xE1t th\u01B0\u01A1ng ri\xEAng."
+      animation: OverhandThrow
+      icon: {fileID: 21300000, guid: 76f02ce025894f7b8f78274717759e25, type: 3}
+      mp: 38
+      cooldown: 11
+      damage: 54
+      range: 10
+      heal: 0
+      color: {r: 1, g: 0.2, b: 0.06, a: 1}
+      mechanic: 16
+      windup: 0.22
+      active: 0.52
+      recovery: 0.16
+      interruptUntil: 0.16499999
+      cancelAfter: 0.636
+      knockback: 2
+      stun: 0.2
+      duration: 0
+      projectileSpeed: 28
+      radius: 2.2
+      hits: 4
+      unlockChapter: 1
+      ultimate: 0
+      windupSfx: Reze_PinFlick
+      castSfx: Reze_Chain_Step
+      impactSfx: Reze_Bomb_Explode
